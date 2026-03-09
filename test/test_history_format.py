@@ -8,7 +8,7 @@ import pandas as pd
 from datetime import datetime, timedelta
 
 # Test the history API to see the response format
-client = api(api_key="56c3dc6ba7d9c9df478e4f19ffc5d3e15e1dd91b5aa11e91c910f202c91eff9d", host="http://127.0.0.1:5000")
+client = api(api_key="YOUR_OPENALGO_API_KEY", host="http://127.0.0.1:5000")
 
 # Get history data
 end_date = datetime.now()
